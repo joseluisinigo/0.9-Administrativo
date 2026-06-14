@@ -1,0 +1,1 @@
+https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/clicsalud/

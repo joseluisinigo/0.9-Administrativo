@@ -1,0 +1,29 @@
+# Directorio con datos sensibles de empresa/clientes (secretos, contrasenas, facturas)
+13-Empresa/
+
+# Archivos de configuracion y secretos
+.env
+.env.local
+*.key
+*.pem
+*.secret
+secrets/
+
+# Archivos dinamicos y temporales
+*.log
+*.tmp
+*.cache
+.DS_Store
+Thumbs.db
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+*.swp

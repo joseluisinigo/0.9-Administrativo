@@ -1,0 +1,310 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-2.5-pro",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "enableAutoFunctionResponse": false,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    }
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "2025 CNAE 6210. Actividades de programación informática.",
+      "role": "user",
+      "tokenCount": 19
+    }, {
+      "text": "**Defining the Scope**\n\nI\u0027m currently focused on defining the scope of \"CNAE 6210.\" I\u0027m also reviewing potential modifications in the 2025 version, specifically looking for any updates to the CNAE structure. I\u0027m exploring \"CNAE 62 10 2025\" and \"modificaciones CNAE 2025\" to get a clearer picture of possible revisions. This will give me a base to move forward.\n\n\n**Refining the Search**\n\nI\u0027m now zeroing in on \"CNAE 6210\" to grasp its current activities. Simultaneously, I\u0027m digging into \"CNAE 62 10 2025\" and \"modificaciones CNAE 2025\" for planned updates. I\u0027m also looking at \"actividades de programación informática CNAE\" to gather specific examples. My aim is to deliver a complete overview of \"CNAE 6210\" for 2025 using all this information.\n\n\n**Reviewing Classification Criteria**\n\nI\u0027ve been looking over CNAE 6210, checking out the included and excluded activities. My search results are quite comprehensive. A new CNAE classification, CNAE- has been noted. I\u0027m now comparing the two classification systems, with a focus on their differences. This comparison should provide clarity on the best classification.\n\n\n**Identifying Key Changes**\n\nI\u0027ve confirmed CNAE-2025\u0027s approval and implementation deadlines, but the current search doesn\u0027t explicitly detail the fate of CNAE 6210 within the update. Digitalization-related reclassifications are mentioned, but no direct correlation exists yet. My next goal is to find details about 6210\u0027s specific modifications or renumbering in the new system.\n\n\n**Analyzing Code Changes**\n\nI\u0027ve successfully verified the shift from CNAE-2009 to CNAE-2025. It seems the old code 6201, representing computer programming, now has a direct equivalent in the new system.\n\n\n**Confirming Code Similarity**\n\nI\u0027ve validated that the transition from CNAE-2009 to CNAE-2025 has a near-identical code correspondence for computer programming. The old code 6201 maps to the new code 6210, with a similar description. To ensure accuracy, I\u0027m verifying the detailed activities under the new code in the official CNAE-2025 annex. Also, I located resources on updating company CNAE codes and their associated deadlines. It seems I am now ready to present a final report.\n\n\n",
+      "role": "model",
+      "tokenCount": 508,
+      "isThought": true,
+      "thinkingBudget": -1,
+      "thoughtSignatures": ["", "", "", "", "", ""],
+      "parts": [{
+        "text": "**Defining the Scope**\n\nI\u0027m currently focused on defining the scope of \"CNAE 6210.\" I\u0027m also reviewing potential modifications in the 2025 version, specifically looking for any updates to the CNAE structure. I\u0027m exploring \"CNAE 62 10 2025\" and \"modificaciones CNAE 2025\" to get a clearer picture of possible revisions. This will give me a base to move forward.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining the Search**\n\nI\u0027m now zeroing in on \"CNAE 6210\" to grasp its current activities. Simultaneously, I\u0027m digging into \"CNAE 62 10 2025\" and \"modificaciones CNAE 2025\" for planned updates. I\u0027m also looking at \"actividades de programación informática CNAE\" to gather specific examples. My aim is to deliver a complete overview of \"CNAE 6210\" for 2025 using all this information.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Reviewing Classification Criteria**\n\nI\u0027ve been looking over CNAE 6210, checking out the included and excluded activities. My search results are quite comprehensive. A new CNAE classification, CNAE- has been noted. I\u0027m now comparing the two classification systems, with a focus on their differences. This comparison should provide clarity on the best classification.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Identifying Key Changes**\n\nI\u0027ve confirmed CNAE-2025\u0027s approval and implementation deadlines, but the current search doesn\u0027t explicitly detail the fate of CNAE 6210 within the update. Digitalization-related reclassifications are mentioned, but no direct correlation exists yet. My next goal is to find details about 6210\u0027s specific modifications or renumbering in the new system.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Code Changes**\n\nI\u0027ve successfully verified the shift from CNAE-2009 to CNAE-2025. It seems the old code 6201, representing computer programming, now has a direct equivalent in the new system.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Confirming Code Similarity**\n\nI\u0027ve validated that the transition from CNAE-2009 to CNAE-2025 has a near-identical code correspondence for computer programming. The old code 6201 maps to the new code 6210, with a similar description. To ensure accuracy, I\u0027m verifying the detailed activities under the new code in the official CNAE-2025 annex. Also, I located resources on updating company CNAE codes and their associated deadlines. It seems I am now ready to present a final report.\n\n\n",
+        "thought": true
+      }]
+    }, {
+      "text": "### Actualización a CNAE 6210 en 2025: Actividades de Programación Informática Detalladas\n\nCon la entrada en vigor de la nueva Clasificación Nacional de Actividades Económicas (CNAE) 2025, el código que agrupa las \"Actividades de programación informática\" ha sido actualizado. Las empresas y autónomos que se dedicaban a la programación informática bajo el código CNAE 2009 6201, ahora se identificarán con el **código CNAE 2025 6210**. Esta modificación forma parte de una actualización más amplia destinada a reflejar con mayor precisión la realidad económica actual, marcada por la digitalización y los avances tecnológicos.\n\nEl Real Decreto 10/2025, publicado en el Boletín Oficial del Estado (BOE), establece esta nueva clasificación que sustituye a la de 2009. El objetivo es alinear la clasificación nacional con los estándares europeos (NACE Rev. 2.1) e internacionales, permitiendo una mayor comparabilidad de los datos estadísticos.\n\n**Actividades comprendidas en el CNAE 6210:**\n\nLa descripción de las actividades englobadas en el CNAE 6210 \"Actividades de programación informática\" es amplia y abarca todo el ciclo de vida del desarrollo de software. Esto incluye:\n\n*   **Diseño, desarrollo y programación:** Creación de la estructura y contenido de programas informáticos, así como la escritura del código.\n*   **Modificación y mantenimiento:** Tareas de actualización, aplicación de parches y corrección de errores para asegurar el correcto funcionamiento del software.\n*   **Pruebas (Testing):** Verificación y validación de los programas informáticos para asegurar su calidad y adecuación a los requisitos.\n*   **Desarrollo de aplicaciones:** Incluye la creación de aplicaciones para diversos fines y plataformas.\n*   **Áreas especializadas:** Se contemplan campos de vanguardia como el desarrollo de aplicaciones de videojuegos, software para empresas y finanzas, aplicaciones de aprendizaje automático e inteligencia artificial.\n\n**Obligación de comunicación del nuevo código:**\n\nTodas las empresas y autónomos tienen la obligación de comunicar su nuevo código CNAE 2025 a la Tesorería General de la Seguridad Social (TGSS). El plazo para realizar esta comunicación para aquellos que ya estaban de alta antes del 16 de enero de 2025 finaliza el **30 de junio de 2025**. Para las nuevas altas a partir de esa fecha, la comunicación deberá realizarse en el momento del alta.\n\nPara facilitar la transición, el Instituto Nacional de Estadística (INE) ha publicado tablas de correspondencia entre los códigos de la CNAE 2009 y la CNAE 2025. En el caso de la correspondencia entre el antiguo código de programación informática y el nuevo, la relación es directa y unívoca:\n\n*   **CNAE 2009:** 6201 - Actividades de programación informática\n*   **CNAE 2025:** 6210 - Actividades de programación informática\n\nEs fundamental que las empresas y profesionales del sector revisen su código CNAE y realicen la actualización pertinente para evitar posibles inconvenientes con la administración.",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 450,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGk4j4DYyeP3qAKsIG-sbfkNOjyAe0bUsH9cL9eMq3LMABYB2gNun09f68pZrl6nEqyfrN68LR_VFwHSJIHz-rR-3vvAWW7J-qgAxiJ9k10ZTY5VP5kXwa5nskJJvLvdhYUMjypTbK1yYUB1JrqDYs4ves3NC7E-pwg8-o9kS2v_31J0dvxLtu0JKmm",
+          "footnoteNumber": 1
+        }, {
+          "index": 450,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9H4KNAeCnF6-9n_NwlrgJmUuhergx4CtkXELqlhmT2cVSwMVs6hL4yBZMnas6GXqy35Rl07Dpvils71FCcqvjIqTe28VATv2HaXXq8qLrUi3p9daFJ8eN1jwsc56j8c-B6VG68zlmT5ZLqaS_SKHH3IDSHjpmnT0FjiBdsM14xwDkRNXyAxNbhtQaPHkfLBFwcGxsi8b1iErVAY5ltsKJiDOwYcwMFKUt97Ih",
+          "footnoteNumber": 2
+        }, {
+          "index": 450,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHnj2BQpnILJWgkIXrdG7a2HrobUvs1dzCFpUk9TkRjp4VJHMyHYqDDgVW1tJMJfB30kei-xpik4xxlcNM4xDM-hwm-VmTazfWHvhLtNx4gT3AAPzMdxav4Ggtyp-HvuTIXDuQDwP3eQBG_AzOiNLKXSyAAF02fKiKh9A-hO84qDd1Rx0hXed1w4BFrsgc%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 648,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQETxyhQXTliZ0WgUIAMHSY8NxViILLUvJ-RNzSClxixCnHCzLG11iceDSQKBnWP9GC_nw6deD6r3DUY2AKzY4R1AWuyNHSCWYtMUoZ1Xph65MNXNwjwfzrYsEK9DfbcYV9Y1FylEoyBm3hJMUMBKSTK4zhaGDaIJj3NbnWsQZpZ4XdkcETxuG1ZbB7lVzLQbKl6tveCYaJ0qIYMzuvSU0p-UuoklTyNqdYhslOZROu2_SZMN40FRCqa2k2bkxe3HyR71P8VNxNvHr03n1OA7OShU6U4-F2ReCvdq9MXSuFjJP88NhXxpA%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 648,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFNhjTaq8TGujBeaHEeuXH1IGhF26OSGNWzTYsyicISWulPNDUp0_2Pmp22Zk1glvaQfRfPJmxyLqGGS0ZGlBdFMuAMu68NK1-nAW-0IbGG5llfxAVZzNjEJjbKTyUK3XE_Ypt1LA-8JmXz2P0Mau4J1Wi_soI1Lethmui9n4qlj6evZCQNVLVXHevezg%3D%3D",
+          "footnoteNumber": 5
+        }, {
+          "index": 648,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFmXdjyEquxSWA5pSdr0CVvMZ9CMM79UDpSAf2CTQzGkmwbvIEULwPgt-WcxSZ0Wuagm3pMLUuzNZxChn1xCLBYC2LVmCOBQMPjLXqM3EwdXS-_xYTekPwjnbkh4oSzntD4GY-n0qaJomlja5NyoxSS6SJBDC4B1dje0seJoo1Z1svQxRT5fRHRFNv2uTRee3qe8lsS91mPfktB9XQnR_sowI7s4PcO6FyeBuI-3K_6",
+          "footnoteNumber": 6
+        }, {
+          "index": 789,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEoAaDX5iKZZgT3Y9SAsb9CMuds9cq6MjqHxXZaABHryhHlFR9TaQjNs-4FqmgRlOym0DzVbo2Jh_NynqEOHkvi5bLvfVWuD7lw5TwkiT6my3u4njog6-oQ8C24YCv9bM-Voq6dSZVFFij9pswVIEIX0aqgXiI40cY1KnVTPbrz_sRVQPdvFNTGgd_7bvZf8sDUGq1jrwyJ3YP-3Fru1Wyd1qQ%3D",
+          "footnoteNumber": 7
+        }, {
+          "index": 789,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEkC9dfhWzjnqYqng6zA-mDec8WSq2CnrqY0MxULDyhsTP1leLrMpyJnnlWIWYKdswYvO8ExInWoRGiGvsjvm-T0LpBG8-XOydq9Wx6EqEdohL5XwoZ0nwegNZnKBZzDtyWs7Nrff2Q4pN9NDnUkkmmYMM%3D",
+          "footnoteNumber": 8
+        }, {
+          "index": 968,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGP1uVQHBQ8Vg9P8m-MyQhjdjMAv_0Ux8Fmm6qUh76lm-qnNUoqePSs-00fDufzRdf4n-bHR7GgI0JRFOzqnXVKKbtL6pmNFt5ivuDLJqh7uhsnZ0ZLbdEgDXAquq4LoYirbS12eogLA1IWKieyiCerbLXT5jDUGuHomSUlLbB5EOsYO97RJai-B7dFLrfGXJiNebRo",
+          "footnoteNumber": 9
+        }, {
+          "index": 1522,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEhc9qAAKSa-7Y62hPlzu-HTBucWKEO0CZt_EAo4I2-rHGG1nU8shSjhWYp7dRwade0m6k1Y7e9Ply8xitdvDKHpDyyZipbcEfKrM238BdgTPrbQEwPaBis46ya7d6ACpZk-uqwF2C68SuCA_mwE7gfDfKBda9I4UWigg80DbbPuOvHJ4dHuaORSFdYH4WSUROuTXWz8-YQf_I%3D",
+          "footnoteNumber": 10
+        }, {
+          "index": 1773,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEhc9qAAKSa-7Y62hPlzu-HTBucWKEO0CZt_EAo4I2-rHGG1nU8shSjhWYp7dRwade0m6k1Y7e9Ply8xitdvDKHpDyyZipbcEfKrM238BdgTPrbQEwPaBis46ya7d6ACpZk-uqwF2C68SuCA_mwE7gfDfKBda9I4UWigg80DbbPuOvHJ4dHuaORSFdYH4WSUROuTXWz8-YQf_I%3D",
+          "footnoteNumber": 10
+        }, {
+          "index": 1992,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEhc9qAAKSa-7Y62hPlzu-HTBucWKEO0CZt_EAo4I2-rHGG1nU8shSjhWYp7dRwade0m6k1Y7e9Ply8xitdvDKHpDyyZipbcEfKrM238BdgTPrbQEwPaBis46ya7d6ACpZk-uqwF2C68SuCA_mwE7gfDfKBda9I4UWigg80DbbPuOvHJ4dHuaORSFdYH4WSUROuTXWz8-YQf_I%3D",
+          "footnoteNumber": 10
+        }, {
+          "index": 2446,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQETxyhQXTliZ0WgUIAMHSY8NxViILLUvJ-RNzSClxixCnHCzLG11iceDSQKBnWP9GC_nw6deD6r3DUY2AKzY4R1AWuyNHSCWYtMUoZ1Xph65MNXNwjwfzrYsEK9DfbcYV9Y1FylEoyBm3hJMUMBKSTK4zhaGDaIJj3NbnWsQZpZ4XdkcETxuG1ZbB7lVzLQbKl6tveCYaJ0qIYMzuvSU0p-UuoklTyNqdYhslOZROu2_SZMN40FRCqa2k2bkxe3HyR71P8VNxNvHr03n1OA7OShU6U4-F2ReCvdq9MXSuFjJP88NhXxpA%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 2612,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGP1uVQHBQ8Vg9P8m-MyQhjdjMAv_0Ux8Fmm6qUh76lm-qnNUoqePSs-00fDufzRdf4n-bHR7GgI0JRFOzqnXVKKbtL6pmNFt5ivuDLJqh7uhsnZ0ZLbdEgDXAquq4LoYirbS12eogLA1IWKieyiCerbLXT5jDUGuHomSUlLbB5EOsYO97RJai-B7dFLrfGXJiNebRo",
+          "footnoteNumber": 9
+        }, {
+          "index": 2885,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGk4j4DYyeP3qAKsIG-sbfkNOjyAe0bUsH9cL9eMq3LMABYB2gNun09f68pZrl6nEqyfrN68LR_VFwHSJIHz-rR-3vvAWW7J-qgAxiJ9k10ZTY5VP5kXwa5nskJJvLvdhYUMjypTbK1yYUB1JrqDYs4ves3NC7E-pwg8-o9kS2v_31J0dvxLtu0JKmm",
+          "footnoteNumber": 1
+        }, {
+          "index": 2885,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9H4KNAeCnF6-9n_NwlrgJmUuhergx4CtkXELqlhmT2cVSwMVs6hL4yBZMnas6GXqy35Rl07Dpvils71FCcqvjIqTe28VATv2HaXXq8qLrUi3p9daFJ8eN1jwsc56j8c-B6VG68zlmT5ZLqaS_SKHH3IDSHjpmnT0FjiBdsM14xwDkRNXyAxNbhtQaPHkfLBFwcGxsi8b1iErVAY5ltsKJiDOwYcwMFKUt97Ih",
+          "footnoteNumber": 2
+        }],
+        "webSearchQueries": ["CNAE-2009 6201 a CNAE-2025 correspondencia", "cambios CNAE 6210 en CNAE-2025", "Real Decreto 10/2025 anexo CNAE-2025"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGk4j4DYyeP3qAKsIG-sbfkNOjyAe0bUsH9cL9eMq3LMABYB2gNun09f68pZrl6nEqyfrN68LR_VFwHSJIHz-rR-3vvAWW7J-qgAxiJ9k10ZTY5VP5kXwa5nskJJvLvdhYUMjypTbK1yYUB1JrqDYs4ves3NC7E-pwg8-o9kS2v_31J0dvxLtu0JKmm",
+          "title": "iranon.es"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9H4KNAeCnF6-9n_NwlrgJmUuhergx4CtkXELqlhmT2cVSwMVs6hL4yBZMnas6GXqy35Rl07Dpvils71FCcqvjIqTe28VATv2HaXXq8qLrUi3p9daFJ8eN1jwsc56j8c-B6VG68zlmT5ZLqaS_SKHH3IDSHjpmnT0FjiBdsM14xwDkRNXyAxNbhtQaPHkfLBFwcGxsi8b1iErVAY5ltsKJiDOwYcwMFKUt97Ih",
+          "title": "conversoriaecnae.es"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHnj2BQpnILJWgkIXrdG7a2HrobUvs1dzCFpUk9TkRjp4VJHMyHYqDDgVW1tJMJfB30kei-xpik4xxlcNM4xDM-hwm-VmTazfWHvhLtNx4gT3AAPzMdxav4Ggtyp-HvuTIXDuQDwP3eQBG_AzOiNLKXSyAAF02fKiKh9A-hO84qDd1Rx0hXed1w4BFrsgc%3D",
+          "title": "idescat.cat"
+        }, {
+          "referenceNumber": 4,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQETxyhQXTliZ0WgUIAMHSY8NxViILLUvJ-RNzSClxixCnHCzLG11iceDSQKBnWP9GC_nw6deD6r3DUY2AKzY4R1AWuyNHSCWYtMUoZ1Xph65MNXNwjwfzrYsEK9DfbcYV9Y1FylEoyBm3hJMUMBKSTK4zhaGDaIJj3NbnWsQZpZ4XdkcETxuG1ZbB7lVzLQbKl6tveCYaJ0qIYMzuvSU0p-UuoklTyNqdYhslOZROu2_SZMN40FRCqa2k2bkxe3HyR71P8VNxNvHr03n1OA7OShU6U4-F2ReCvdq9MXSuFjJP88NhXxpA%3D%3D",
+          "title": "femeval.es"
+        }, {
+          "referenceNumber": 5,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFNhjTaq8TGujBeaHEeuXH1IGhF26OSGNWzTYsyicISWulPNDUp0_2Pmp22Zk1glvaQfRfPJmxyLqGGS0ZGlBdFMuAMu68NK1-nAW-0IbGG5llfxAVZzNjEJjbKTyUK3XE_Ypt1LA-8JmXz2P0Mau4J1Wi_soI1Lethmui9n4qlj6evZCQNVLVXHevezg%3D%3D",
+          "title": "femz.es"
+        }, {
+          "referenceNumber": 6,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFmXdjyEquxSWA5pSdr0CVvMZ9CMM79UDpSAf2CTQzGkmwbvIEULwPgt-WcxSZ0Wuagm3pMLUuzNZxChn1xCLBYC2LVmCOBQMPjLXqM3EwdXS-_xYTekPwjnbkh4oSzntD4GY-n0qaJomlja5NyoxSS6SJBDC4B1dje0seJoo1Z1svQxRT5fRHRFNv2uTRee3qe8lsS91mPfktB9XQnR_sowI7s4PcO6FyeBuI-3K_6",
+          "title": "csfconsulting.es"
+        }, {
+          "referenceNumber": 7,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEoAaDX5iKZZgT3Y9SAsb9CMuds9cq6MjqHxXZaABHryhHlFR9TaQjNs-4FqmgRlOym0DzVbo2Jh_NynqEOHkvi5bLvfVWuD7lw5TwkiT6my3u4njog6-oQ8C24YCv9bM-Voq6dSZVFFij9pswVIEIX0aqgXiI40cY1KnVTPbrz_sRVQPdvFNTGgd_7bvZf8sDUGq1jrwyJ3YP-3Fru1Wyd1qQ%3D",
+          "title": "supercontable.com"
+        }, {
+          "referenceNumber": 8,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEkC9dfhWzjnqYqng6zA-mDec8WSq2CnrqY0MxULDyhsTP1leLrMpyJnnlWIWYKdswYvO8ExInWoRGiGvsjvm-T0LpBG8-XOydq9Wx6EqEdohL5XwoZ0nwegNZnKBZzDtyWs7Nrff2Q4pN9NDnUkkmmYMM%3D",
+          "title": "boe.es"
+        }, {
+          "referenceNumber": 9,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGP1uVQHBQ8Vg9P8m-MyQhjdjMAv_0Ux8Fmm6qUh76lm-qnNUoqePSs-00fDufzRdf4n-bHR7GgI0JRFOzqnXVKKbtL6pmNFt5ivuDLJqh7uhsnZ0ZLbdEgDXAquq4LoYirbS12eogLA1IWKieyiCerbLXT5jDUGuHomSUlLbB5EOsYO97RJai-B7dFLrfGXJiNebRo",
+          "title": "ine.es"
+        }, {
+          "referenceNumber": 10,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEhc9qAAKSa-7Y62hPlzu-HTBucWKEO0CZt_EAo4I2-rHGG1nU8shSjhWYp7dRwade0m6k1Y7e9Ply8xitdvDKHpDyyZipbcEfKrM238BdgTPrbQEwPaBis46ya7d6ACpZk-uqwF2C68SuCA_mwE7gfDfKBda9I4UWigg80DbbPuOvHJ4dHuaORSFdYH4WSUROuTXWz8-YQf_I%3D",
+          "title": "supercontable.com"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 704,
+      "parts": [{
+        "text": "### Actualización a CNAE 6210 en 2025: Actividades de Programación Inform"
+      }, {
+        "text": "ática Detalladas\n\nCon la entrada en vigor de la nueva Clasificación Nacional de Actividades Económicas (CNA"
+      }, {
+        "text": "E) 2025, el código que agrupa las \"Actividades de programación informática\" ha sido actualizado"
+      }, {
+        "text": ". Las empresas y autónomos que se dedicaban a la programación informática bajo el código CNAE 2009 "
+      }, {
+        "text": "6201, ahora se identificarán con el **código CNAE 2025 6210"
+      }, {
+        "text": "**. Esta modificación forma parte de una actualización más amplia destinada"
+      }, {
+        "text": " a reflejar con mayor precisión la realidad económica actual, marcada por la digitalización y los avances tecnológicos.\n\nEl Real Decreto 10/2025, publicado en el Boletín Oficial"
+      }, {
+        "text": " del Estado (BOE), establece esta nueva clasificación que sustituye a la de 2009. El objetivo es alinear la clasificación nacional con los estándares europeos (NACE Rev. 2."
+      }, {
+        "text": "1) e internacionales, permitiendo una mayor comparabilidad de los datos estadísticos.\n\n**Act"
+      }, {
+        "text": "ividades comprendidas en el CNAE 6210:**\n\nLa descripción de las actividades englobadas en el"
+      }, {
+        "text": " CNAE 6210 \"Actividades de programación informática\" es amplia y abarca todo el ciclo de vida"
+      }, {
+        "text": " del desarrollo de software. Esto incluye:\n\n*   **Diseño, desarrollo y programación:** Creación de la estructura y contenido"
+      }, {
+        "text": " de programas informáticos, así como la escritura del código.\n*   **Modificación y mantenimiento:** Tareas de actualización,"
+      }, {
+        "text": " aplicación de parches y corrección de errores para asegurar el correcto funcionamiento del software.\n*   "
+      }, {
+        "text": "**Pruebas (Testing):** Verificación y validación de los programas informáticos para asegurar su calidad y adecu"
+      }, {
+        "text": "ación a los requisitos.\n*   **Desarrollo de aplicaciones:** Incluye la creación de aplicaciones para diversos fines"
+      }, {
+        "text": " y plataformas.\n*   **Áreas especializadas:** Se contemplan campos de vanguard"
+      }, {
+        "text": "ia como el desarrollo de aplicaciones de videojuegos, software para empresas y finanzas, aplicaciones de aprendizaje automático e inteligencia artificial.\n\n**Obligación de comunicación del nuevo código:**\n\nTodas las empresas y autónomos tienen"
+      }, {
+        "text": " la obligación de comunicar su nuevo código CNAE 2025 a la Tesorería General de la Seguridad Social ("
+      }, {
+        "text": "TGSS). El plazo para realizar esta comunicación para aquellos que ya estaban de alta antes del 16 de enero de 20"
+      }, {
+        "text": "25 finaliza el **30 de junio de 2025**. Para las nuevas altas a partir de esa"
+      }, {
+        "text": " fecha, la comunicación deberá realizarse en el momento del alta.\n\nPara facilitar la transición, el Instituto"
+      }, {
+        "text": " Nacional de Estadística (INE) ha publicado tablas de correspondencia entre los códigos de la CNAE 2009"
+      }, {
+        "text": " y la CNAE 2025. En el caso de la correspondencia entre el"
+      }, {
+        "text": " antiguo código de programación informática y el nuevo, la relación es directa y unívoca:\n\n*   **CNAE 2"
+      }, {
+        "text": "009:** 6201 - Actividades de programación informática\n*   **CNAE 2"
+      }, {
+        "text": "025:** 6210 - Actividades de programación informática"
+      }, {
+        "text": "\n\nEs fundamental que las empresas y profesionales del sector revisen su código CNAE y realicen la actualización pertinente para evitar"
+      }, {
+        "text": " posibles inconvenientes con la administración."
+      }]
+    }, {
+      "text": "puede haber un cnae 62 con dos gititos?",
+      "role": "user",
+      "tokenCount": 14
+    }, {
+      "text": "**Analyzing CNAE Codes**\n\nI\u0027ve initiated a Google search for \"CNAE 62\" to decipher its meaning within the National Classification of Economic Activities framework. I\u0027m also delving into the structure of CNAE codes, specifically to ascertain if a two-digit code constitutes a valid and informative classification level.\n\n\n**Examining CNAE Subdivisions**\n\nI\u0027m now investigating potential subclassifications within the CNAE 62 division to understand its granular detail. The goal is to determine the hierarchy of these codes. I\u0027m aiming to answer whether a two-digit \"62\" code is a standalone valid category or necessitates further digits for specificity. I should have a definitive answer shortly.\n\n\n**Investigating Spanish CNAE**\n\nI\u0027ve learned that CNAE 62 is \"Programación, consultoría y otras actividades relacionadas con la informática\" in the Spanish system. This initial research gave insight into the CNAE\u0027s hierarchical structure. Delving deeper, I\u0027m now exploring the specific activities coded under this division.\n\n\n**Formulating a Response**\n\nI\u0027m solidifying my understanding of the CNAE structure. My initial research revealed that a two-digit code, like CNAE 62, represents a valid \"division\" within the Spanish classification system. I\u0027m now drafting a concise explanation, addressing the user\u0027s specific query about two-digit codes.\n\n\n",
+      "role": "model",
+      "tokenCount": 287,
+      "isThought": true,
+      "thinkingBudget": -1,
+      "thoughtSignatures": ["", "", "", ""],
+      "parts": [{
+        "text": "**Analyzing CNAE Codes**\n\nI\u0027ve initiated a Google search for \"CNAE 62\" to decipher its meaning within the National Classification of Economic Activities framework. I\u0027m also delving into the structure of CNAE codes, specifically to ascertain if a two-digit code constitutes a valid and informative classification level.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Examining CNAE Subdivisions**\n\nI\u0027m now investigating potential subclassifications within the CNAE 62 division to understand its granular detail. The goal is to determine the hierarchy of these codes. I\u0027m aiming to answer whether a two-digit \"62\" code is a standalone valid category or necessitates further digits for specificity. I should have a definitive answer shortly.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Investigating Spanish CNAE**\n\nI\u0027ve learned that CNAE 62 is \"Programación, consultoría y otras actividades relacionadas con la informática\" in the Spanish system. This initial research gave insight into the CNAE\u0027s hierarchical structure. Delving deeper, I\u0027m now exploring the specific activities coded under this division.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Formulating a Response**\n\nI\u0027m solidifying my understanding of the CNAE structure. My initial research revealed that a two-digit code, like CNAE 62, represents a valid \"division\" within the Spanish classification system. I\u0027m now drafting a concise explanation, addressing the user\u0027s specific query about two-digit codes.\n\n\n",
+        "thought": true
+      }]
+    }, {
+      "text": "### El Código CNAE 62: Un Vistazo a la Clasificación de Actividades Informáticas\n\nSí, puede existir un código CNAE con solo dos dígitos, y el **CNAE 62** es un ejemplo de ello. Este código representa una **división** dentro de la Clasificación Nacional de Actividades Económicas de España, agrupando un conjunto de actividades relacionadas.\n\nLa estructura de la CNAE se organiza de forma jerárquica para clasificar las actividades económicas de manera detallada y precisa. Esta estructura se compone de varios niveles:\n\n*   **Sección:** El nivel más general, identificado con una letra (por ejemplo, la Sección J corresponde a \"Información y comunicaciones\").\n*   **División:** Un desglose de la sección, identificado con dos dígitos. El **CNAE 62** es una división dentro de la Sección J.\n*   **Grupo:** Una subdivisión de la división, con tres dígitos.\n*   **Clase:** El nivel más específico, compuesto por cuatro dígitos.\n\nPor lo tanto, el código **CNAE 62** se refiere a la división de **\"Programación, consultoría y otras actividades relacionadas con la informática\"**. Este es un nivel de clasificación válido y se utiliza para agrupar a todas las empresas y profesionales cuya actividad principal se enmarca en este ámbito general.\n\nDentro de la división 62, existen grupos y clases que especifican aún más la actividad. Por ejemplo, dentro de esta división se pueden encontrar códigos más detallados como:\n\n*   **62.01:** Actividades de programación informática.\n*   **62.02:** Actividades de consultoría informática.\n*   **62.03:** Gestión de recursos informáticos.\n*   **62.09:** Otros servicios relacionados con las tecnologías de la información y la informática.\n\nEn resumen, un código CNAE de dos dígitos como el 62 es una categoría oficial y representa un nivel de agregación superior que engloba a varios grupos y clases de actividades más específicas dentro del sector de la tecnología de la información.",
+      "role": "model",
+      "finishReason": "STOP",
+      "parts": [{
+        "text": "### El Código CNAE 62: Un Vistazo a la Clasificación de Actividades Informáticas\n\nSí"
+      }, {
+        "text": ", puede existir un código CNAE con solo dos dígitos, y el **CNAE 62** es un ejemplo de"
+      }, {
+        "text": " ello. Este código representa una **división** dentro de la Clasificación Nacional de Actividades Económicas de España,"
+      }, {
+        "text": " agrupando un conjunto de actividades relacionadas.\n\nLa estructura de la CNAE se organiza de forma jerárquica para"
+      }, {
+        "text": " clasificar las actividades económicas de manera detallada y precisa. Esta estructura se compone"
+      }, {
+        "text": " de varios niveles:\n\n*   **Sección:** El nivel más general, identificado con una letra (por ejemplo,"
+      }, {
+        "text": " la Sección J corresponde a \"Información y comunicaciones\").\n*   **División:**"
+      }, {
+        "text": " Un desglose de la sección, identificado con dos dígitos. El **CNAE 62** es una división"
+      }, {
+        "text": " dentro de la Sección J.\n*   **Grupo:** Una subdivisión de la división, con"
+      }, {
+        "text": " tres dígitos.\n*   **Clase:** El nivel más específico, compuesto por cuatro dígitos.\n\nPor lo tanto, el"
+      }, {
+        "text": " código **CNAE 62** se refiere a la división de **\"Programación, consultoría y otras actividades relacionadas"
+      }, {
+        "text": " con la informática\"**. Este es un nivel de clasificación válido y se utiliza para"
+      }, {
+        "text": " agrupar a todas las empresas y profesionales cuya actividad principal se enmarca en este ámbito general.\n\nDentro de la"
+      }, {
+        "text": " división 62, existen grupos y clases que especifican aún más la actividad. Por ejemplo, dentro de esta división se pueden"
+      }, {
+        "text": " encontrar códigos más detallados como:\n\n*   **62.01:** Actividades de programación informática.\n*   "
+      }, {
+        "text": "**62.02:** Actividades de consultoría informática.\n*   **62.03:** Gestión"
+      }, {
+        "text": " de recursos informáticos.\n*   **62.09:** Otros servicios relacionados con las tecnologías de la información"
+      }, {
+        "text": " y la informática.\n\nEn resumen, un código CNAE de dos dígitos como el 62 es una categoría oficial"
+      }, {
+        "text": " y representa un nivel de agregación superior que engloba a varios grupos y clases de actividades más específicas dentro del sector de la tecnología"
+      }, {
+        "text": " de la información."
+      }]
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-2.5-flash-image",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 8192,
+    "enableCodeExecution": false,
+    "enableSearchAsATool": false,
+    "responseModalities": ["IMAGE", "TEXT"],
+    "enableBrowseAsATool": false,
+    "enableAutoFunctionResponse": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "\nSuperContable.com\nhttps://www.supercontable.com › IAE\n·\nTranslate this page\n2025 CNAE 6210.Actividades de programación informática. · programas para sistemas · programas informáticos y aplicaciones de videojuegos/aplicaciones de juegos ...\nAI Overview\n+5\nLas actividades de programación informática en el CNAE 2025 se clasifican principalmente bajo el grupo 62.1 Actividades de programación informática, y el código específico para estas actividades es 6210. Este código abarca el diseño, desarrollo y mantenimiento de software, incluyendo sistemas, aplicaciones, videojuegos e inteligencia artificial. \nCódigos principales del CNAE 2025 para programación informática\n621: Actividades de programación informática (categoría principal). \n6210: Actividades de programación informática. Este código incluye:\nDiseño de la estructura y contenido de programas informáticos. \nEscritura, modificación y mantenimiento de programas. \nProgramas para sistemas, aplicaciones (incluyendo empresas y finanzas), videojuegos e inteligencia artificial. \nCódigos relacionados\n62: Programación, consultoría y otras actividades relacionadas con la informática (división general). \n6220: Actividades de consultoría informática y gestión de instalaciones informáticas. \n6290: Otros servicios relacionados con las tecnologías de la información y la informática. \n\ncual es el de 2025 y 2009\n\n",
+      "role": "user",
+      "tokenCount": 317
+    }, {
+      "text": "El texto que proporcionaste se refiere a las actividades de programación informática bajo la clasificación **CNAE 2025**.\n\n*   **CNAE 2025 para programación informática:** El código principal es **6210. Actividades de programación informática.**\n\nEl texto no menciona directamente el equivalente de 2009. Sin embargo, dado que el CNAE 2025 es una actualización, es muy probable que el CNAE 2009 tuviera un código similar o idéntico para esta actividad, ya que suelen haber correspondencias directas entre las versiones, aunque el nombre o la descripción exacta puedan variar ligeramente.\n\nSi necesitas el código CNAE 2009 exacto para \"Actividades de programación informática\", necesitarías consultar una tabla de correspondencias entre el CNAE 2009 y el CNAE 2025, o directamente el listado del CNAE 2009.\n\nAquí tienes una representación visual de la idea:\n",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 213,
+      "parts": [{
+        "text": "El texto"
+      }, {
+        "text": " que"
+      }, {
+        "text": " proporcionaste"
+      }, {
+        "text": " se"
+      }, {
+        "text": " refiere a"
+      }, {
+        "text": " las actividades de programación"
+      }, {
+        "text": " informática bajo la"
+      }, {
+        "text": " clasificación **"
+      }, {
+        "text": "CNAE "
+      }, {
+        "text": "2025"
+      }, {
+        "text": "**.\n\n*   "
+      }, {
+        "text": "**CNAE"
+      }, {
+        "text": " 202"
+      }, {
+        "text": "5 para"
+      }, {
+        "text": " programación informática:** El"
+      }, {
+        "text": " código principal es **"
+      }, {
+        "text": "6210"
+      }, {
+        "text": "."
+      }, {
+        "text": " Actividades de programación"
+      }, {
+        "text": " informática.**"
+      }, {
+        "text": "\n\nEl texto no"
+      }, {
+        "text": " menciona"
+      }, {
+        "text": " directamente"
+      }, {
+        "text": " el equivalente"
+      }, {
+        "text": " de 20"
+      }, {
+        "text": "09. Sin"
+      }, {
+        "text": " embargo, dado"
+      }, {
+        "text": " que el CNAE"
+      }, {
+        "text": " 202"
+      }, {
+        "text": "5 es una actualización"
+      }, {
+        "text": ", es muy"
+      }, {
+        "text": " probable que el"
+      }, {
+        "text": " CNA"
+      }, {
+        "text": "E 20"
+      }, {
+        "text": "09 tuviera"
+      }, {
+        "text": " un código similar o"
+      }, {
+        "text": " id"
+      }, {
+        "text": "éntico para esta"
+      }, {
+        "text": " actividad, ya que"
+      }, {
+        "text": " suelen"
+      }, {
+        "text": " haber"
+      }, {
+        "text": " correspond"
+      }, {
+        "text": "encias direct"
+      }, {
+        "text": "as entre las versiones"
+      }, {
+        "text": ","
+      }, {
+        "text": " aunque el"
+      }, {
+        "text": " nombre o"
+      }, {
+        "text": " la descripción exacta puedan"
+      }, {
+        "text": " variar ligeramente"
+      }, {
+        "text": ".\n\nSi"
+      }, {
+        "text": " necesitas el código CNA"
+      }, {
+        "text": "E 20"
+      }, {
+        "text": "09 exact"
+      }, {
+        "text": "o para \""
+      }, {
+        "text": "Actividades de programación"
+      }, {
+        "text": " informática\", necesitarías"
+      }, {
+        "text": " consultar una tabla"
+      }, {
+        "text": " de correspondencias entre"
+      }, {
+        "text": " el CNAE "
+      }, {
+        "text": "2009"
+      }, {
+        "text": " y el CNAE"
+      }, {
+        "text": " 202"
+      }, {
+        "text": "5, o directamente"
+      }, {
+        "text": " el"
+      }, {
+        "text": " list"
+      }, {
+        "text": "ado del CNAE"
+      }, {
+        "text": " 200"
+      }, {
+        "text": "9.\n\nAquí"
+      }, {
+        "text": " tienes una representación"
+      }, {
+        "text": " visual de la idea"
+      }, {
+        "text": ":\n"
+      }]
+    }, {
+      "text": "me puedo dar de alta en esto ?  \n\nШФ \u0011-*\"-\u001c(\u001c\u001e$Ţ)я\u0001\u001e*).0\u0027/*-ļ\u001c\u00014\u0001*/-\u001c.\u0001\u001c\u001e/$1$\u001f\u001c\u001f .\u0001\n- \u0027\u001c\u001e$*)\u001c\u001f\u001c.\u0001\u001e*)\u0001\u0027\u001c\u0001$)!*-(ù/$\u001e\u001c ШФюТ \u0011-*\"-\u001c(\u001c\u001e$Ţ)я\u0001\u001e*).0\u0027/*-ļ\u001c\u00014\u0001*/-\u001c.\u0001\u001c\u001e/$1$\u001f\u001c\u001f .\u0001\n- \u0027\u001c\u001e$*)\u001c\u001f\u001c.\u0001\u001e*)\u0001\u0027\u001c\u0001$)!*-(ù/$\u001e\u001c\nШФюЫ \u0010/-*.\u0001. -1$\u001e$*.\u0001- \u0027\u001c\u001e$*)\u001c\u001f*.\u0001\u001e*)\u0001\u0027\u001c.\u0001\n/ \u001e)*\u0027*\"ļ\u001c.\u0001\u001f \u0001\u0027\u001c\u0001$)!*-(\u001c\u001e$Ţ)\u00014\u0001\u0027\u001c\u0001$)!*-(ù/$\u001e\u001c",
+      "role": "user",
+      "tokenCount": 224
+    }, {
+      "text": "El texto que has proporcionado en tu última pregunta parece estar codificado o corrupto, lo que hace imposible entender a qué te refieres con \"darte de alta en esto\".\n\nPara poder ayudarte, por favor, reformula tu pregunta de manera clara y en un lenguaje legible. Si te refieres a darte de alta como autónomo o empresa para realizar las actividades de programación informática mencionadas anteriormente (CNAE 6210), entonces sí, es posible.\n\nUna vez que me proporciones la información de forma legible, podré darte una respuesta más precisa.",
+      "role": "model",
+      "finishReason": "STOP",
+      "parts": [{
+        "text": "El"
+      }, {
+        "text": " texto que has"
+      }, {
+        "text": " proporcionado en"
+      }, {
+        "text": " tu"
+      }, {
+        "text": " última"
+      }, {
+        "text": " pregunta parece estar"
+      }, {
+        "text": " codificado o"
+      }, {
+        "text": " corrupt"
+      }, {
+        "text": "o, lo que"
+      }, {
+        "text": " hace imposible"
+      }, {
+        "text": " entender"
+      }, {
+        "text": " a"
+      }, {
+        "text": " qué te"
+      }, {
+        "text": " refieres con"
+      }, {
+        "text": " \"d"
+      }, {
+        "text": "arte"
+      }, {
+        "text": " de alta en esto"
+      }, {
+        "text": "\"."
+      }, {
+        "text": "\n\nPara poder ayudarte"
+      }, {
+        "text": ", por"
+      }, {
+        "text": " favor, reform"
+      }, {
+        "text": "ula tu pregunta de"
+      }, {
+        "text": " manera clara y en"
+      }, {
+        "text": " un"
+      }, {
+        "text": " lenguaje legible. Si"
+      }, {
+        "text": " te"
+      }, {
+        "text": " refieres a"
+      }, {
+        "text": " dar"
+      }, {
+        "text": "te de alta como"
+      }, {
+        "text": " autón"
+      }, {
+        "text": "omo o"
+      }, {
+        "text": " empresa"
+      }, {
+        "text": " para realizar las actividades"
+      }, {
+        "text": " de programación informática mencion"
+      }, {
+        "text": "adas anteriormente"
+      }, {
+        "text": " ("
+      }, {
+        "text": "CNAE "
+      }, {
+        "text": "6210"
+      }, {
+        "text": "), entonces"
+      }, {
+        "text": " sí, es posible"
+      }, {
+        "text": ".\n\nUna"
+      }, {
+        "text": " vez que me"
+      }, {
+        "text": " proporciones la"
+      }, {
+        "text": " información"
+      }, {
+        "text": " de forma legible"
+      }, {
+        "text": ", pod"
+      }, {
+        "text": "ré dar"
+      }, {
+        "text": "te una respuesta más"
+      }, {
+        "text": " precisa."
+      }]
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}
